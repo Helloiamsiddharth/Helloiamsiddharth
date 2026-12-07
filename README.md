@@ -30,7 +30,7 @@
 
 - 💻 **Full-Stack & Systems Focus:**
   - Engineering end-to-end distributed software systems, high-throughput microservices, and modern desktop/web applications.
-  - Architecting resilient backends with **FastAPI, Node.js, and C++ core engines** paired with modern frontends.
+  - Architecting resilient backends with **FastAPI, Node.js, and Python core engines** paired with modern frontends.
 
 - 🤖 **AI, ML & Automation:**
   - Building autonomous **AI agents**, production RAG pipelines, and intelligent workflow automation using **Python**.
